@@ -1,0 +1,148 @@
+body {
+  background-color: #001422;
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  color: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.circle {
+  border-radius: 100%;
+  position: absolute;
+}
+
+.circle-1 {
+  height: 115px;
+  width: 115px;
+  background-image: radial-gradient(69.62% 69.62% at 50.00% 50.00%, #EA88FA 0%, #7526F5 100%);
+  top: -57px;
+  left: -50px;
+}
+
+.circle-2 {
+  height: 300px;
+  width: 300px;
+  background-image: radial-gradient(63.76% 63.76% at 50.00% 50.00%, #FF00C7 0%, #BD95FF 0.01%, #A661FF 32.29%, #6100FF 98.59%);
+  top: -94px;
+  right: -235px;
+}
+
+.circle-3 {
+  height: 150px;
+  width: 150px;
+  background-image: radial-gradient(69.62% 69.62% at 50.00% 50.00%, #EA88FA 0%, #7526F5 100%);
+  bottom: -60px;
+  left: -70px;
+}
+
+.card-container {
+  position: relative;
+}
+
+.card {
+  max-width: 350px;
+  /* height: 500px; */
+  background-image: linear-gradient(184deg, rgba(255, 255, 255, 0.40) 0%, rgba(255, 255, 255, 0.10) 100%);
+  backdrop-filter: blur(11.15625px);
+  border-radius: 11px;
+  position: relative;
+  padding: 18px;
+}
+
+.card-content {
+  border: 0.744px solid rgba(255, 255, 255, 0.30);
+  border-radius: 11px;
+}
+
+.card-image {
+  width: 100%;
+  box-sizing: border-box;
+  vertical-align: middle;
+  border-radius: 11px;
+}
+
+.card-text {
+  padding: 24px 18px;
+}
+
+.tag-heart-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tag-heart-container img {
+  cursor: pointer;
+}
+
+.tag {
+  color: #ffd147;
+  font-family: Montserrat;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 123, 0.442);
+  padding: 4px 8px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 700px;
+}
+
+.card-subtitle {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.star-ratings {
+  display: flex;
+  align-items: center;
+}
+
+.rating-value {
+  color: #f1c644;
+  font-size: 14px;
+  margin-inline: 8px;
+}
+
+.rating-count {
+  color: aliceblue;
+  font-size: 13px;
+}
+
+.icon {
+  width: 25px;
+  filter: invert(1);
+  /* used to make the icon white */
+}
+
+.card-button {
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-block: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  font-family: inherit;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.card-button:hover {
+  opacity: 1;
+}
